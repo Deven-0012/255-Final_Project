@@ -7,7 +7,7 @@ This project implements a comprehensive machine learning pipeline to predict emp
 **Course:** Data Mining – Final Project  
 **Instructor:** Prof. Gautam Krishna  
 **Team Members:** Weiyu Wang, Deven Desai, Aarsh Sheth  
-**Due Date:** October 24, 2025
+**Due Date:** December 5, 2025
 
 ## 🎯 Objectives
 
@@ -15,6 +15,7 @@ This project implements a comprehensive machine learning pipeline to predict emp
 - Compare performance of 5 classic machine learning algorithms
 - Identify key factors influencing employee attrition
 - Provide interpretable, actionable insights for HR decision-making
+- Deploy production-ready API and interactive dashboard
 - Address ethical considerations in HR analytics
 
 ## 📊 Dataset
@@ -41,6 +42,10 @@ This project implements a comprehensive machine learning pipeline to predict emp
 - **imbalanced-learn:** SMOTE for class imbalance handling
 - **SHAP:** Model interpretability and feature importance
 - **LIME:** Local interpretable model explanations
+- **FastAPI:** REST API for predictions
+- **Streamlit:** Interactive web dashboard
+- **MLflow:** Model versioning and tracking
+- **Plotly:** Interactive visualizations
 
 ## 📁 Project Structure
 
@@ -51,43 +56,65 @@ Claud/
 ├── propressing and clean.py          # Data preprocessing script
 ├── visualization_script.py           # Comprehensive visualizations
 ├── interpretability_analysis.py      # SHAP & LIME analysis
-├── README.md                         # Project documentation
-├── requirements.txt                  # Python dependencies
+├── generate_employee_predictions.py   # Detailed employee predictions
+├── run_complete_analysis.py           # Master execution script
 │
-├── WA_Fn-UseC_-HR-Employee-Attrition.csv  # Dataset
+├── api/                               # FastAPI REST API
+│   ├── app.py                        # API application
+│   ├── save_model.py                 # Model saving utility
+│   └── models/                        # Model artifacts (auto-created)
+│       ├── best_model.pkl
+│       ├── scaler.pkl
+│       ├── label_encoder.pkl
+│       └── feature_names.pkl
 │
-└── results/                          # All output files (auto-created)
-    ├── csv/                          # CSV result files
-    │   ├── model_comparison_results.csv
-    │   ├── feature_importance.csv
-    │   ├── test_predictions.csv
-    │   ├── shap_feature_importance.csv
-    │   └── shap_lime_comparison.csv
-    ├── figures/                      # All visualization PNG files
-    │   ├── fig1_attrition_distribution.png
-    │   ├── fig2_demographic_analysis.png
-    │   ├── fig3_attrition_by_categories.png
-    │   ├── fig4_numerical_analysis.png
-    │   ├── fig5_correlation_heatmap.png
-    │   ├── fig6_satisfaction_analysis.png
-    │   ├── fig7_model_performance_comparison.png
-    │   ├── fig8_radar_chart.png
-    │   ├── fig9_feature_importance.png
-    │   ├── fig10_age_distribution.png
-    │   ├── fig11_income_analysis.png
-    │   ├── fig12_tenure_analysis.png
-    │   ├── shap_summary_plot.png
-    │   ├── shap_bar_plot.png
-    │   ├── shap_waterfall_plot.png
-    │   ├── shap_partial_dependence.png
-    │   ├── lime_high_risk_employee.png
-    │   ├── lime_low_risk_employee.png
-    │   ├── lime_multiple_instances.png
-    │   └── shap_lime_comparison.png
-    ├── lime/                         # LIME HTML explanations
-    │   ├── lime_explanation_high_risk.html
-    │   └── lime_explanation_low_risk.html
-    └── output.xlsx                   # Excel statistics file
+├── dashboard/                         # Streamlit Dashboard
+│   └── app.py                        # Interactive web interface
+│
+├── mlflow_tracking.py                 # MLflow integration
+├── start_deployment.sh                # Deployment startup script
+│
+├── results/                           # All output files (auto-created)
+│   ├── csv/                          # CSV result files
+│   │   ├── model_comparison_results.csv
+│   │   ├── feature_importance.csv
+│   │   ├── test_predictions.csv
+│   │   ├── employee_predictions_detailed.csv
+│   │   ├── high_risk_employees.csv
+│   │   ├── shap_feature_importance.csv
+│   │   └── shap_lime_comparison.csv
+│   ├── figures/                      # All visualization PNG files
+│   │   ├── fig1_attrition_distribution.png
+│   │   ├── fig2_demographic_analysis.png
+│   │   ├── fig3_attrition_by_categories.png
+│   │   ├── fig4_numerical_analysis.png
+│   │   ├── fig5_correlation_heatmap.png
+│   │   ├── fig6_satisfaction_analysis.png
+│   │   ├── fig7_model_performance_comparison.png
+│   │   ├── fig8_radar_chart.png
+│   │   ├── fig9_feature_importance.png
+│   │   ├── fig10_age_distribution.png
+│   │   ├── fig11_income_analysis.png
+│   │   ├── fig12_tenure_analysis.png
+│   │   ├── shap_summary_plot.png
+│   │   ├── shap_bar_plot.png
+│   │   ├── shap_waterfall_plot.png
+│   │   ├── shap_partial_dependence.png
+│   │   ├── lime_high_risk_employee.png
+│   │   ├── lime_low_risk_employee.png
+│   │   ├── lime_multiple_instances.png
+│   │   └── shap_lime_comparison.png
+│   ├── lime/                         # LIME HTML explanations
+│   │   ├── lime_explanation_high_risk.html
+│   │   └── lime_explanation_low_risk.html
+│   └── output.xlsx                   # Excel statistics file
+│
+├── README.md                          # This file
+├── README_DEPLOYMENT.md               # Deployment guide
+├── PROJECT_SUMMARY.md                 # Executive summary
+├── requirements.txt                   # Python dependencies
+├── .gitignore                        # Git ignore rules
+└── WA_Fn-UseC_-HR-Employee-Attrition.csv  # Dataset
 ```
 
 ## 🚀 Getting Started
@@ -146,11 +173,13 @@ This script will:
   - Support Vector Machine
 - Compare model performance
 - Save results to CSV files
+- Save model artifacts for API deployment
 
 **Expected Output:**
 - `results/csv/model_comparison_results.csv` - Performance metrics for all models
 - `results/csv/feature_importance.csv` - Feature importance scores
 - `results/csv/test_predictions.csv` - Predictions on test set
+- `api/models/*.pkl` - Model artifacts for API
 
 ### Step 2: Generate Visualizations
 
@@ -186,7 +215,20 @@ All saved to `results/`:
 - `lime/` - HTML interactive explanations
 - `csv/` - Comparative analysis (SHAP vs LIME)
 
-### Step 4: Data Preprocessing (Optional)
+### Step 4: Generate Detailed Employee Predictions
+
+Create comprehensive predictions file for all employees:
+
+```bash
+python generate_employee_predictions.py
+```
+
+**Generated Files:**
+- `results/csv/employee_predictions_detailed.csv` - All employees with predictions
+- `results/csv/high_risk_employees.csv` - High-risk employees list
+- `results/csv/prediction_summary.csv` - Summary statistics
+
+### Step 5: Data Preprocessing (Optional)
 
 If you need to run preprocessing separately:
 
@@ -197,6 +239,83 @@ python "propressing and clean.py"
 This generates:
 - `results/output.xlsx` - Statistical summaries and crosstabs
 - `results/figures/` - Attrition rate plots by category
+
+## 🚀 Deployment
+
+### API Deployment (FastAPI)
+
+Start the REST API server:
+
+```bash
+uvicorn api.app:app --host 0.0.0.0 --port 8000 --reload
+```
+
+The API will be available at: `http://localhost:8000`
+
+**API Endpoints:**
+- `GET /` - API information
+- `GET /health` - Health check
+- `POST /predict` - Single employee prediction
+- `POST /predict/batch` - Batch predictions
+- `GET /docs` - Interactive API documentation (Swagger UI)
+- `GET /redoc` - Alternative API documentation
+
+**Test the API:**
+```python
+import requests
+
+employee_data = {
+    "Age": 35,
+    "BusinessTravel": "Travel_Rarely",
+    "Department": "Sales",
+    # ... (see API docs for full schema)
+}
+
+response = requests.post("http://localhost:8000/predict", json=employee_data)
+print(response.json())
+```
+
+### Dashboard Deployment (Streamlit)
+
+Start the interactive dashboard:
+
+```bash
+streamlit run dashboard/app.py
+```
+
+The dashboard will open automatically at: `http://localhost:8501`
+
+**Dashboard Features:**
+1. **Single Prediction** - Interactive form for individual predictions
+2. **Batch Prediction** - Upload CSV for bulk predictions
+3. **Dashboard Analytics** - Charts and statistics
+4. **Model Info** - Performance metrics and feature importance
+
+### MLflow UI
+
+Start MLflow tracking UI:
+
+```bash
+mlflow ui
+```
+
+Available at: `http://localhost:5000`
+
+**Features:**
+- Experiment tracking
+- Model versioning
+- Performance comparison
+- Model registry
+
+### Quick Deployment Script
+
+Use the startup script to launch all services:
+
+```bash
+./start_deployment.sh
+```
+
+Or see `README_DEPLOYMENT.md` for detailed deployment instructions.
 
 ## 📊 Models Implemented
 
@@ -270,11 +389,11 @@ Typical performance metrics (may vary based on data):
 
 | Model | Accuracy | Precision | Recall | F1-Score | ROC-AUC |
 |-------|----------|-----------|--------|----------|---------|
-| Random Forest | ~0.95 | ~0.94 | ~0.96 | ~0.95 | ~0.99 |
-| Logistic Regression | ~0.88 | ~0.87 | ~0.89 | ~0.88 | ~0.95 |
-| Decision Tree | ~0.92 | ~0.91 | ~0.93 | ~0.92 | ~0.97 |
-| KNN | ~0.90 | ~0.89 | ~0.91 | ~0.90 | ~0.96 |
-| SVM | ~0.89 | ~0.88 | ~0.90 | ~0.89 | ~0.95 |
+| K-Nearest Neighbors | ~0.94 | ~0.91 | ~0.98 | ~0.94 | ~0.99 |
+| Support Vector Machine | ~0.94 | ~0.98 | ~0.90 | ~0.94 | ~0.98 |
+| Random Forest | ~0.93 | ~0.94 | ~0.92 | ~0.93 | ~0.98 |
+| Logistic Regression | ~0.93 | ~0.96 | ~0.91 | ~0.93 | ~0.97 |
+| Decision Tree | ~0.84 | ~0.84 | ~0.85 | ~0.84 | ~0.90 |
 
 ### Key Insights
 
@@ -355,18 +474,58 @@ Based on interpretability analysis, top factors influencing attrition:
    pip install lime
    ```
 
-## 📚 References
+5. **API Model Not Found:**
+   - Ensure you've run `python employee_attrition_complete.py` first
+   - Check that `api/models/` directory contains `.pkl` files
 
-- IBM HR Analytics Employee Attrition Dataset
-- SHAP Documentation: https://shap.readthedocs.io/
-- LIME Documentation: https://github.com/marcotcr/lime
-- Scikit-learn Documentation: https://scikit-learn.org/
+6. **Feature Name Mismatch:**
+   - Restart the API server after training
+   - Ensure `feature_names.pkl` exists in `api/models/`
 
-## 👥 Team
+## 📚 Project Deliverables
 
-- **Weiyu Wang**
-- **Deven Desai**
-- **Aarsh Sheth**
+### Code Files
+- ✅ `employee_attrition_complete.py` - Main ML pipeline
+- ✅ `visualization_script.py` - Comprehensive visualizations
+- ✅ `interpretability_analysis.py` - SHAP & LIME analysis
+- ✅ `generate_employee_predictions.py` - Detailed predictions
+- ✅ `run_complete_analysis.py` - Master execution script
+- ✅ `api/app.py` - FastAPI REST API
+- ✅ `dashboard/app.py` - Streamlit dashboard
+- ✅ `mlflow_tracking.py` - MLflow integration
+
+### Documentation
+- ✅ `README.md` - Complete project documentation (this file)
+- ✅ `README_DEPLOYMENT.md` - Deployment guide
+- ✅ `PROJECT_SUMMARY.md` - Executive summary
+- ✅ `requirements.txt` - Python dependencies
+
+### Results
+- ✅ Model comparison results (CSV)
+- ✅ Feature importance rankings (CSV)
+- ✅ Test predictions (CSV)
+- ✅ Detailed employee predictions (CSV)
+- ✅ 12+ visualization figures (PNG)
+- ✅ SHAP plots (PNG)
+- ✅ LIME explanations (PNG, HTML)
+- ✅ Excel statistics file
+
+### Deployment
+- ✅ Production-ready REST API
+- ✅ Interactive web dashboard
+- ✅ Model versioning with MLflow
+- ✅ Comprehensive deployment documentation
+
+## 🎓 Academic Information
+
+**Course:** Data Mining  
+**Instructor:** Prof. Gautam Krishna  
+**Team Members:**
+- Weiyu Wang
+- Deven Desai
+- Aarsh Sheth
+
+**Due Date:** December 5, 2025
 
 ## 📄 License
 
@@ -377,8 +536,17 @@ This project is for educational purposes as part of the Data Mining course.
 - Prof. Gautam Krishna for guidance and instruction
 - IBM for providing the HR Analytics dataset
 - Open-source community for excellent ML libraries
+- Contributors to scikit-learn, SHAP, LIME, FastAPI, and Streamlit
+
+## 📞 Support
+
+For questions or issues:
+1. Check the troubleshooting section above
+2. Review the deployment guide: `README_DEPLOYMENT.md`
+3. Check project summary: `PROJECT_SUMMARY.md`
 
 ---
 
 **Note:** This project is designed for educational purposes. When implementing in production, ensure proper data governance, model validation, and ethical AI practices.
 
+**Last Updated:** November 2025
