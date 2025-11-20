@@ -1,0 +1,137 @@
+EmployeeNumber,Prediction_Status,Risk_Level,Attrition_Probability,Predicted_Attrition,Actual_Attrition_Numeric,Attrition,Correct_Prediction,Age,Gender,Department,JobRole,MaritalStatus,MonthlyIncome,YearsAtCompany,TotalWorkingYears,JobSatisfaction,EnvironmentSatisfaction,WorkLifeBalance,OverTime,BusinessTravel,Education,EducationField
+1494,Likely to Leave,High Risk,0.9590476190476191,1,1,Yes,True,24,Male,Research & Development,Laboratory Technician,Single,3172,0,4,1,2,2,Yes,Travel_Frequently,3,Medical
+1878,Likely to Leave,High Risk,0.9488333333333334,1,1,Yes,True,22,Male,Research & Development,Research Scientist,Single,2472,1,1,2,4,3,Yes,Travel_Rarely,1,Life Sciences
+1319,Likely to Leave,High Risk,0.9480833333333333,1,1,Yes,True,52,Male,Sales,Sales Executive,Single,8446,8,10,2,2,2,Yes,Travel_Rarely,3,Life Sciences
+1108,Likely to Leave,High Risk,0.9474047619047619,1,1,Yes,True,33,Male,Research & Development,Research Scientist,Single,2313,2,5,2,1,3,Yes,Travel_Rarely,3,Medical
+622,Likely to Leave,High Risk,0.9413095238095237,1,1,Yes,True,26,Male,Research & Development,Laboratory Technician,Single,2340,1,1,4,3,1,Yes,Travel_Rarely,3,Technical Degree
+19,Likely to Leave,High Risk,0.9410952380952382,1,1,Yes,True,28,Male,Research & Development,Laboratory Technician,Single,2028,4,6,3,3,3,Yes,Travel_Rarely,3,Life Sciences
+1868,Likely to Leave,High Risk,0.9357916666666667,1,1,Yes,True,29,Male,Research & Development,Research Scientist,Single,2439,1,1,4,4,2,Yes,Travel_Frequently,2,Life Sciences
+478,Likely to Leave,High Risk,0.93375,1,1,Yes,True,21,Female,Sales,Sales Representative,Single,2174,3,3,2,1,3,Yes,Travel_Frequently,1,Technical Degree
+991,Likely to Leave,High Risk,0.9313690476190475,1,1,Yes,True,31,Male,Research & Development,Research Scientist,Single,2321,3,4,1,3,3,Yes,Non-Travel,2,Medical
+47,Likely to Leave,High Risk,0.9251785714285714,1,1,Yes,True,50,Male,Sales,Sales Representative,Married,2683,3,3,3,1,3,Yes,Travel_Rarely,2,Marketing
+1862,Likely to Leave,High Risk,0.9248095238095237,1,1,Yes,True,32,Male,Sales,Sales Executive,Single,9907,2,7,2,3,2,Yes,Travel_Rarely,4,Marketing
+959,Likely to Leave,High Risk,0.9231190476190476,1,1,Yes,True,19,Male,Sales,Sales Representative,Single,2121,1,1,2,4,4,Yes,Travel_Rarely,3,Other
+1968,Likely to Leave,High Risk,0.9183928571428572,1,1,Yes,True,53,Male,Sales,Sales Executive,Single,10448,2,15,1,1,2,Yes,Travel_Rarely,4,Life Sciences
+1758,Likely to Leave,High Risk,0.9183154761904762,1,1,Yes,True,33,Female,Sales,Sales Executive,Single,8564,0,11,1,1,2,Yes,Travel_Rarely,3,Life Sciences
+1649,Likely to Leave,High Risk,0.9179523809523811,1,1,Yes,True,40,Male,Research & Development,Laboratory Technician,Single,2166,4,10,1,1,1,Yes,Travel_Rarely,3,Life Sciences
+33,Likely to Leave,High Risk,0.9123174603174601,1,1,Yes,True,32,Female,Research & Development,Research Scientist,Single,3919,10,10,1,2,3,Yes,Travel_Frequently,1,Life Sciences
+1100,Likely to Leave,High Risk,0.9103571428571428,1,1,Yes,True,35,Male,Sales,Sales Executive,Single,9582,8,9,1,4,3,Yes,Travel_Rarely,3,Technical Degree
+614,Likely to Leave,High Risk,0.9093531746031747,1,1,Yes,True,18,Male,Sales,Sales Representative,Single,1878,0,0,2,2,3,Yes,Travel_Frequently,3,Marketing
+55,Likely to Leave,High Risk,0.9084345238095237,1,1,Yes,True,26,Male,Research & Development,Laboratory Technician,Single,2293,1,1,3,1,2,No,Travel_Rarely,3,Life Sciences
+1331,Likely to Leave,High Risk,0.9064126984126984,1,1,Yes,True,31,Female,Sales,Sales Representative,Single,2302,3,3,2,4,4,Yes,Travel_Frequently,3,Life Sciences
+952,Likely to Leave,High Risk,0.9023055555555552,1,1,Yes,True,25,Male,Sales,Sales Representative,Married,2413,1,1,2,3,3,Yes,Travel_Rarely,2,Marketing
+1053,Likely to Leave,High Risk,0.9000476190476189,1,1,Yes,True,26,Male,Research & Development,Research Scientist,Married,2042,3,6,1,1,3,Yes,Travel_Frequently,3,Life Sciences
+1458,Likely to Leave,High Risk,0.8997797619047619,1,1,Yes,True,39,Female,Research & Development,Laboratory Technician,Single,3646,1,11,1,1,4,Yes,Non-Travel,3,Life Sciences
+960,Likely to Leave,High Risk,0.8995059523809524,1,1,Yes,True,20,Male,Research & Development,Laboratory Technician,Single,2973,1,1,1,1,3,No,Travel_Rarely,3,Technical Degree
+1248,Likely to Leave,High Risk,0.8951865079365079,1,1,Yes,True,19,Female,Research & Development,Research Scientist,Single,1859,1,1,2,1,4,Yes,Non-Travel,3,Medical
+485,Likely to Leave,High Risk,0.8906428571428574,1,1,Yes,True,33,Female,Sales,Sales Representative,Single,2851,1,1,3,4,3,Yes,Travel_Rarely,3,Marketing
+1427,Likely to Leave,High Risk,0.8891666666666669,1,1,Yes,True,31,Female,Sales,Sales Representative,Single,1359,1,1,3,2,3,No,Travel_Frequently,4,Life Sciences
+1016,Likely to Leave,High Risk,0.8891071428571428,1,1,Yes,True,20,Female,Research & Development,Research Scientist,Single,2600,1,1,1,4,3,Yes,Travel_Rarely,3,Medical
+1624,Likely to Leave,High Risk,0.8883948412698411,1,1,Yes,True,18,Female,Sales,Sales Representative,Single,1569,0,0,4,2,4,Yes,Travel_Frequently,2,Medical
+167,Likely to Leave,High Risk,0.8875238095238096,1,1,Yes,True,19,Male,Sales,Sales Representative,Single,1675,0,0,3,4,2,Yes,Travel_Rarely,1,Marketing
+2055,Likely to Leave,High Risk,0.8846865079365079,1,1,Yes,True,50,Male,Sales,Sales Executive,Divorced,10854,3,20,1,4,3,Yes,Travel_Rarely,3,Marketing
+702,Likely to Leave,High Risk,0.8828690476190478,1,1,Yes,True,33,Male,Research & Development,Research Scientist,Single,3348,10,10,1,1,3,Yes,Travel_Frequently,3,Life Sciences
+1318,Likely to Leave,High Risk,0.8714357864357867,1,1,Yes,True,40,Male,Sales,Sales Executive,Single,9094,5,9,2,4,3,Yes,Travel_Rarely,4,Marketing
+235,Likely to Leave,High Risk,0.8692857142857143,1,1,Yes,True,19,Female,Sales,Sales Representative,Single,2325,0,1,1,3,4,No,Travel_Frequently,1,Technical Degree
+1279,Likely to Leave,High Risk,0.8658690476190476,1,1,Yes,True,21,Female,Research & Development,Laboratory Technician,Single,2625,2,2,3,1,1,No,Travel_Frequently,2,Life Sciences
+994,Likely to Leave,High Risk,0.865547619047619,1,1,Yes,True,29,Female,Research & Development,Research Scientist,Single,2404,0,3,1,4,3,Yes,Travel_Rarely,3,Life Sciences
+1939,Likely to Leave,High Risk,0.8654126984126984,1,1,Yes,True,32,Female,Research & Development,Research Scientist,Single,2432,4,8,3,1,3,Yes,Travel_Frequently,2,Life Sciences
+1844,Likely to Leave,High Risk,0.8653829365079365,1,1,Yes,True,29,Male,Human Resources,Human Resources,Divorced,2335,2,4,1,1,3,Yes,Travel_Rarely,3,Human Resources
+1157,Likely to Leave,High Risk,0.8653311688311689,1,1,Yes,True,33,Female,Sales,Sales Executive,Single,8224,5,6,1,1,3,Yes,Travel_Rarely,4,Marketing
+65,Likely to Leave,High Risk,0.8614880952380952,1,1,Yes,True,28,Male,Research & Development,Laboratory Technician,Single,3441,2,2,3,3,2,Yes,Travel_Rarely,4,Technical Degree
+1273,Likely to Leave,High Risk,0.8612499999999998,1,1,Yes,True,25,Male,Sales,Sales Representative,Single,1118,1,1,4,3,3,Yes,Travel_Frequently,1,Life Sciences
+492,Likely to Leave,High Risk,0.8554999999999998,1,1,Yes,True,40,Male,Sales,Sales Executive,Married,6380,6,8,3,3,3,Yes,Travel_Rarely,2,Marketing
+1944,Likely to Leave,High Risk,0.8533809523809525,1,1,Yes,True,27,Female,Human Resources,Human Resources,Married,2863,1,1,2,1,3,No,Travel_Frequently,3,Human Resources
+261,Likely to Leave,High Risk,0.8515555555555555,1,1,Yes,True,35,Male,Research & Development,Manufacturing Director,Married,5916,1,8,3,2,3,Yes,Travel_Rarely,2,Life Sciences
+1433,Likely to Leave,High Risk,0.8508766233766234,1,1,Yes,True,31,Female,Research & Development,Research Scientist,Single,1261,1,1,2,1,4,No,Travel_Rarely,3,Life Sciences
+587,Likely to Leave,High Risk,0.8490039682539683,1,1,Yes,True,31,Male,Research & Development,Healthcare Representative,Married,9824,1,12,3,1,3,No,Travel_Frequently,3,Life Sciences
+1767,Likely to Leave,High Risk,0.8470595238095235,1,1,Yes,True,43,Male,Research & Development,Research Scientist,Married,2437,1,6,3,3,3,Yes,Travel_Frequently,3,Technical Degree
+554,Likely to Leave,High Risk,0.8428762626262628,1,1,Yes,True,24,Female,Sales,Sales Representative,Single,3202,5,6,2,1,3,Yes,Travel_Rarely,1,Technical Degree
+4,Likely to Leave,High Risk,0.8393333333333334,1,1,Yes,True,37,Male,Research & Development,Laboratory Technician,Single,2090,0,7,3,4,3,Yes,Travel_Rarely,2,Other
+1200,Likely to Leave,High Risk,0.8343373015873017,1,1,Yes,True,44,Male,Research & Development,Research Scientist,Single,2936,6,6,3,3,3,Yes,Travel_Rarely,4,Life Sciences
+1077,Likely to Leave,High Risk,0.8331428571428571,1,1,Yes,True,20,Female,Sales,Sales Representative,Single,2323,2,2,4,4,3,Yes,Travel_Frequently,3,Marketing
+1645,Likely to Leave,High Risk,0.8327159090909091,1,1,Yes,True,35,Male,Sales,Sales Executive,Divorced,5440,2,7,4,1,2,Yes,Travel_Rarely,2,Medical
+1783,Likely to Leave,High Risk,0.8325337301587302,1,1,Yes,True,22,Female,Research & Development,Laboratory Technician,Married,2398,1,1,1,3,3,Yes,Travel_Rarely,1,Medical
+1372,Likely to Leave,High Risk,0.8306230158730159,1,1,Yes,True,55,Male,Sales,Sales Executive,Single,13695,19,24,3,1,2,Yes,Travel_Rarely,4,Marketing
+1489,Likely to Leave,High Risk,0.8298549783549783,1,1,Yes,True,34,Female,Sales,Sales Executive,Single,4599,15,16,2,1,4,Yes,Travel_Rarely,4,Medical
+1167,Likely to Leave,High Risk,0.8287083333333333,1,1,Yes,True,42,Male,Sales,Sales Executive,Single,13758,21,22,1,3,2,Yes,Travel_Frequently,3,Life Sciences
+137,Likely to Leave,High Risk,0.8207678571428572,1,1,Yes,True,20,Female,Research & Development,Laboratory Technician,Single,2926,1,1,4,4,3,Yes,Travel_Frequently,3,Life Sciences
+142,Likely to Leave,High Risk,0.8207142857142857,1,1,Yes,True,25,Male,Sales,Sales Executive,Single,5744,6,6,3,3,3,Yes,Travel_Rarely,3,Marketing
+816,Likely to Leave,High Risk,0.8186726190476192,1,1,Yes,True,29,Female,Research & Development,Laboratory Technician,Married,2319,1,1,1,2,3,Yes,Travel_Rarely,2,Life Sciences
+1504,Likely to Leave,High Risk,0.8172857142857143,1,1,Yes,True,28,Male,Research & Development,Laboratory Technician,Single,2561,0,8,1,3,2,No,Travel_Frequently,2,Medical
+593,Likely to Leave,High Risk,0.816404761904762,1,1,Yes,True,22,Male,Research & Development,Laboratory Technician,Single,3894,2,4,3,3,3,No,Travel_Frequently,1,Technical Degree
+1733,Likely to Leave,High Risk,0.8125238095238093,1,1,Yes,True,36,Male,Sales,Sales Executive,Divorced,6134,2,16,1,2,3,Yes,Travel_Rarely,5,Marketing
+163,Likely to Leave,High Risk,0.8108174603174603,1,1,Yes,True,31,Male,Sales,Sales Executive,Married,6172,7,12,3,2,2,Yes,Travel_Rarely,4,Life Sciences
+514,Likely to Leave,High Risk,0.8082440476190476,1,1,Yes,True,30,Male,Research & Development,Research Scientist,Single,2285,1,3,4,3,3,Yes,Travel_Frequently,3,Technical Degree
+1017,Likely to Leave,High Risk,0.8057857142857142,1,1,Yes,True,30,Female,Research & Development,Laboratory Technician,Single,2422,3,4,2,2,3,No,Travel_Frequently,3,Medical
+1752,Likely to Leave,High Risk,0.8047222222222223,1,1,Yes,True,29,Female,Sales,Sales Representative,Single,2760,2,2,2,2,3,No,Travel_Rarely,3,Marketing
+785,Likely to Leave,High Risk,0.8035793650793649,1,1,Yes,True,47,Female,Sales,Sales Executive,Single,6397,5,8,3,2,3,Yes,Travel_Frequently,2,Life Sciences
+970,Likely to Leave,High Risk,0.8033273809523809,1,1,Yes,True,37,Male,Sales,Sales Executive,Married,10609,14,17,3,1,1,No,Travel_Rarely,4,Life Sciences
+911,Likely to Leave,High Risk,0.8000032467532467,1,1,Yes,True,32,Male,Research & Development,Laboratory Technician,Single,2795,1,1,4,1,1,Yes,Travel_Rarely,4,Life Sciences
+1604,Likely to Leave,High Risk,0.7992162698412699,1,1,Yes,True,28,Male,Research & Development,Laboratory Technician,Married,2408,1,1,2,3,3,Yes,Travel_Rarely,3,Medical
+147,Likely to Leave,High Risk,0.795920634920635,1,1,Yes,True,34,Male,Research & Development,Laboratory Technician,Single,6074,9,9,3,1,3,Yes,Travel_Frequently,3,Life Sciences
+1079,Likely to Leave,High Risk,0.7951277056277055,1,1,Yes,True,21,Female,Research & Development,Laboratory Technician,Single,1416,1,1,1,3,2,No,Travel_Rarely,3,Life Sciences
+175,Likely to Leave,High Risk,0.7939166666666665,1,1,Yes,True,31,Female,Sales,Sales Executive,Married,4559,2,4,3,2,3,Yes,Travel_Rarely,3,Life Sciences
+932,Likely to Leave,High Risk,0.7930892857142858,1,1,Yes,True,39,Male,Research & Development,Laboratory Technician,Married,2404,2,8,1,4,1,Yes,Travel_Rarely,3,Medical
+741,Likely to Leave,High Risk,0.792611111111111,1,1,Yes,True,28,Female,Research & Development,Research Scientist,Single,2216,7,10,2,1,3,Yes,Travel_Rarely,2,Life Sciences
+1439,Likely to Leave,High Risk,0.7917440476190475,1,1,Yes,True,25,Male,Sales,Sales Representative,Married,4400,3,6,1,1,3,No,Travel_Rarely,2,Life Sciences
+1004,Likely to Leave,High Risk,0.7911666666666668,1,1,Yes,True,30,Female,Research & Development,Research Scientist,Married,2132,5,7,3,1,3,Yes,Travel_Rarely,3,Life Sciences
+297,Likely to Leave,High Risk,0.7845257936507938,1,1,Yes,True,30,Female,Research & Development,Research Scientist,Single,2657,5,8,1,4,3,Yes,Travel_Rarely,3,Technical Degree
+394,Likely to Leave,High Risk,0.7832023809523811,1,1,Yes,True,26,Male,Research & Development,Laboratory Technician,Divorced,2373,3,5,2,1,3,Yes,Travel_Rarely,4,Medical
+248,Likely to Leave,High Risk,0.7830687229437229,1,1,Yes,True,41,Female,Sales,Sales Representative,Single,3140,4,4,2,2,2,Yes,Travel_Rarely,2,Marketing
+1928,Likely to Leave,High Risk,0.7802777777777777,1,1,Yes,True,29,Male,Sales,Sales Representative,Single,1091,1,1,1,3,3,No,Travel_Frequently,3,Technical Degree
+590,Likely to Leave,High Risk,0.7796309523809524,1,1,Yes,True,34,Female,Human Resources,Human Resources,Divorced,9950,3,11,1,2,3,Yes,Travel_Frequently,3,Human Resources
+315,Likely to Leave,High Risk,0.7792519841269844,1,1,Yes,True,29,Male,Research & Development,Research Scientist,Single,2389,4,4,4,3,2,Yes,Travel_Rarely,1,Medical
+1420,Likely to Leave,High Risk,0.7791309523809521,1,1,Yes,True,49,Male,Research & Development,Laboratory Technician,Single,4284,4,20,1,1,3,No,Travel_Frequently,2,Life Sciences
+1487,Likely to Leave,High Risk,0.7738154761904761,1,1,Yes,True,29,Female,Sales,Sales Executive,Single,5765,5,7,2,1,1,No,Travel_Frequently,3,Technical Degree
+1684,Likely to Leave,High Risk,0.7705357142857143,1,1,Yes,True,23,Male,Research & Development,Laboratory Technician,Single,3989,5,5,3,4,3,Yes,Travel_Rarely,1,Medical
+1818,Likely to Leave,High Risk,0.7697916666666669,1,1,Yes,True,26,Female,Human Resources,Human Resources,Married,2148,5,6,2,4,3,Yes,Travel_Rarely,2,Medical
+454,Likely to Leave,High Risk,0.7672922077922079,1,1,Yes,True,29,Male,Research & Development,Laboratory Technician,Married,2119,7,7,1,2,2,Yes,Travel_Rarely,4,Other
+440,Likely to Leave,High Risk,0.7669285714285712,1,1,Yes,True,28,Male,Research & Development,Research Scientist,Married,3464,3,5,4,1,2,Yes,Travel_Rarely,4,Medical
+967,Likely to Leave,High Risk,0.7663333333333334,1,1,Yes,True,36,Male,Sales,Sales Executive,Married,10325,16,16,4,3,3,Yes,Travel_Rarely,1,Life Sciences
+701,Likely to Leave,High Risk,0.7662083333333336,1,1,Yes,True,20,Male,Research & Development,Research Scientist,Single,1009,1,1,3,4,3,Yes,Travel_Rarely,1,Medical
+1792,Likely to Leave,High Risk,0.7652043650793648,1,1,Yes,True,44,Male,Research & Development,Research Scientist,Divorced,2342,5,6,2,3,2,Yes,Travel_Frequently,2,Medical
+1691,Likely to Leave,High Risk,0.7621666666666669,1,1,Yes,True,48,Female,Sales,Sales Representative,Married,2655,9,19,3,4,3,Yes,Travel_Frequently,2,Medical
+648,Likely to Leave,High Risk,0.7599880952380953,1,1,Yes,True,30,Male,Sales,Sales Representative,Married,2033,1,1,1,2,4,No,Travel_Frequently,4,Life Sciences
+243,Likely to Leave,High Risk,0.7579285714285718,1,1,Yes,True,19,Male,Research & Development,Laboratory Technician,Single,1102,1,1,4,2,2,No,Travel_Rarely,3,Life Sciences
+896,Likely to Leave,High Risk,0.7568333333333335,1,1,Yes,True,29,Female,Sales,Sales Representative,Divorced,2800,3,5,3,2,3,Yes,Travel_Rarely,3,Medical
+1522,Likely to Leave,High Risk,0.7561488095238096,1,1,Yes,True,29,Male,Research & Development,Research Scientist,Single,2362,9,11,1,1,1,No,Travel_Rarely,4,Technical Degree
+299,Likely to Leave,High Risk,0.7522162698412697,1,1,Yes,True,30,Female,Sales,Sales Executive,Single,6696,6,9,1,3,2,No,Travel_Frequently,4,Marketing
+1379,Likely to Leave,High Risk,0.7505416666666666,1,1,Yes,True,31,Female,Sales,Sales Representative,Single,2785,1,3,4,3,4,No,Travel_Frequently,3,Life Sciences
+401,Likely to Leave,High Risk,0.7502103174603175,1,1,Yes,True,26,Male,Sales,Sales Executive,Single,5828,8,8,4,4,3,Yes,Travel_Rarely,4,Marketing
+1203,Likely to Leave,High Risk,0.7493472222222222,1,1,Yes,True,22,Male,Research & Development,Research Scientist,Married,2853,0,1,4,3,3,Yes,Travel_Frequently,4,Life Sciences
+1111,Likely to Leave,High Risk,0.7474523809523811,1,1,Yes,True,28,Male,Research & Development,Laboratory Technician,Divorced,2596,1,1,2,1,3,No,Travel_Frequently,3,Medical
+811,Likely to Leave,High Risk,0.7460059523809522,1,1,Yes,True,23,Male,Research & Development,Laboratory Technician,Married,1601,0,1,1,3,3,Yes,Travel_Rarely,3,Life Sciences
+331,Likely to Leave,High Risk,0.7425238095238096,1,1,Yes,True,32,Male,Research & Development,Laboratory Technician,Single,3730,3,4,3,4,1,Yes,Travel_Rarely,3,Life Sciences
+1010,Likely to Leave,High Risk,0.7402837301587303,1,1,Yes,True,35,Male,Research & Development,Laboratory Technician,Divorced,3743,4,5,2,3,1,Yes,Travel_Rarely,4,Other
+355,Likely to Leave,High Risk,0.737986111111111,1,1,Yes,True,31,Male,Research & Development,Laboratory Technician,Single,3479,5,6,2,3,4,No,Travel_Frequently,2,Medical
+45,Likely to Leave,High Risk,0.7372321428571429,1,1,Yes,True,24,Male,Research & Development,Research Scientist,Married,2293,2,6,4,2,2,Yes,Travel_Rarely,3,Medical
+1081,Likely to Leave,High Risk,0.7367202380952382,1,1,Yes,True,51,Male,Research & Development,Research Scientist,Married,2461,10,18,3,1,4,Yes,Travel_Rarely,4,Life Sciences
+190,Likely to Leave,High Risk,0.736154761904762,1,1,Yes,True,32,Female,Research & Development,Laboratory Technician,Single,4200,5,10,1,1,4,No,Travel_Rarely,3,Medical
+1716,Likely to Leave,High Risk,0.7335416666666669,1,1,Yes,True,47,Male,Sales,Sales Executive,Married,12936,23,25,3,3,1,No,Travel_Frequently,3,Life Sciences
+1175,Likely to Leave,High Risk,0.7329424603174606,1,1,Yes,True,28,Female,Research & Development,Laboratory Technician,Married,2515,1,1,4,3,2,Yes,Travel_Rarely,1,Life Sciences
+1464,Likely to Leave,High Risk,0.7327023809523808,1,1,Yes,True,31,Male,Research & Development,Laboratory Technician,Married,3722,2,7,4,2,1,Yes,Travel_Frequently,3,Life Sciences
+1933,Likely to Leave,High Risk,0.7326690115440115,1,1,Yes,True,28,Female,Sales,Sales Executive,Single,9854,2,6,3,4,3,Yes,Travel_Rarely,2,Marketing
+1188,Likely to Leave,High Risk,0.7319166666666667,1,1,Yes,True,43,Female,Sales,Sales Executive,Single,5346,4,7,3,1,2,No,Travel_Rarely,3,Marketing
+918,Likely to Leave,High Risk,0.7311190476190476,1,1,Yes,True,58,Male,Research & Development,Laboratory Technician,Divorced,2380,1,3,4,4,2,Yes,Travel_Frequently,1,Life Sciences
+608,Likely to Leave,High Risk,0.728267857142857,1,1,Yes,True,26,Female,Human Resources,Human Resources,Divorced,2741,7,8,3,2,2,Yes,Travel_Frequently,4,Life Sciences
+2023,Likely to Leave,High Risk,0.7237539682539682,1,1,Yes,True,23,Male,Sales,Sales Representative,Married,1790,1,1,1,4,2,No,Travel_Frequently,3,Marketing
+342,Likely to Leave,High Risk,0.7232797619047617,1,1,Yes,True,37,Male,Research & Development,Manufacturing Director,Divorced,10048,1,17,3,1,3,No,Travel_Frequently,3,Medical
+133,Likely to Leave,High Risk,0.7220992063492062,1,1,Yes,True,37,Male,Human Resources,Human Resources,Divorced,2073,3,7,1,3,3,Yes,Travel_Rarely,4,Human Resources
+1537,Likely to Leave,High Risk,0.7179047619047619,1,1,Yes,True,31,Female,Research & Development,Research Scientist,Single,4084,7,7,3,4,1,No,Travel_Frequently,3,Life Sciences
+1405,Likely to Leave,High Risk,0.7174603174603175,1,1,Yes,True,27,Female,Research & Development,Research Scientist,Single,2394,8,8,3,4,3,Yes,Travel_Rarely,4,Life Sciences
+405,Likely to Leave,High Risk,0.7174583333333334,1,1,Yes,True,18,Male,Research & Development,Laboratory Technician,Single,1420,0,0,3,3,3,No,Travel_Rarely,3,Life Sciences
+1486,Likely to Leave,High Risk,0.7169424603174603,1,1,Yes,True,28,Male,Sales,Sales Representative,Married,2909,3,5,3,1,4,No,Travel_Frequently,3,Technical Degree
+1380,Likely to Leave,High Risk,0.7160773809523812,1,1,Yes,True,35,Female,Sales,Sales Executive,Married,4614,4,5,3,4,2,Yes,Travel_Frequently,4,Marketing
+752,Likely to Leave,High Risk,0.7117857142857144,1,1,Yes,True,42,Male,Research & Development,Research Scientist,Divorced,2759,2,7,3,3,3,Yes,Travel_Frequently,3,Medical
+922,Likely to Leave,High Risk,0.7097489177489179,1,1,Yes,True,20,Female,Sales,Sales Representative,Single,2044,2,2,3,3,2,No,Travel_Rarely,3,Medical
+647,Likely to Leave,High Risk,0.7095000000000001,1,1,Yes,True,24,Female,Research & Development,Laboratory Technician,Married,2886,6,6,3,1,3,Yes,Travel_Frequently,3,Life Sciences
+502,Likely to Leave,High Risk,0.7074164862914865,1,1,Yes,True,34,Male,Sales,Sales Executive,Single,5304,5,9,4,1,2,Yes,Non-Travel,3,Marketing
+986,Likely to Leave,High Risk,0.7067638888888887,1,1,Yes,True,40,Female,Sales,Sales Executive,Single,13194,1,22,2,2,2,Yes,Non-Travel,3,Life Sciences
+723,Likely to Leave,High Risk,0.7049345238095238,1,1,Yes,True,50,Male,Sales,Sales Executive,Married,6796,4,18,3,2,3,Yes,Travel_Frequently,2,Technical Degree
+1905,Likely to Leave,High Risk,0.7042083333333332,1,1,Yes,True,34,Male,Research & Development,Research Scientist,Married,2307,5,5,1,4,3,Yes,Non-Travel,4,Technical Degree
+64,Likely to Leave,High Risk,0.7030674603174605,1,1,Yes,True,48,Male,Research & Development,Laboratory Technician,Single,5381,1,23,3,1,3,Yes,Travel_Rarely,2,Life Sciences
+1,Likely to Leave,High Risk,0.7027261904761906,1,1,Yes,True,41,Female,Sales,Sales Executive,Single,5993,6,8,4,2,1,Yes,Travel_Rarely,2,Life Sciences
+848,Likely to Leave,High Risk,0.7019226190476188,1,1,Yes,True,26,Female,Research & Development,Research Scientist,Married,2366,8,8,3,3,3,Yes,Travel_Frequently,2,Medical
+1569,Likely to Leave,High Risk,0.7014623015873017,1,1,Yes,True,35,Female,Research & Development,Laboratory Technician,Divorced,2074,1,1,1,1,3,Yes,Travel_Rarely,3,Life Sciences
+796,Likely to Leave,High Risk,0.7000575396825397,1,1,Yes,True,26,Male,Sales,Sales Executive,Single,5326,4,6,1,4,2,No,Travel_Rarely,3,Technical Degree

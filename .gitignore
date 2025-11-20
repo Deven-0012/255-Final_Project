@@ -1,0 +1,42 @@
+# Results folder (uncomment if you don't want to commit results)
+# results/
+
+# Model artifacts (sensitive, don't commit)
+api/models/*.pkl
+api/models/*.pkl
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+.venv
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# MLflow
+mlruns/
+mlartifacts/
+
+# Data files (uncomment if dataset is large)
+# *.csv
+# *.xlsx
+
+# Logs
+*.log
